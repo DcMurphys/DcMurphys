@@ -11,16 +11,16 @@
 
 ---
 
-### About
+### About Me
 
 Data Scientist and Machine Learning Engineer focused on turning real-world data into deployed, decision-ready models: from problem framing and leakage-safe pipelines to experiment tracking, serving, and stakeholder dashboards. Every project follows CRISP-DM, ships with reproducible pipelines and automated tests, and is benchmarked against a simple baseline before a complex model is accepted.
 
-- **External Reviewer (AI/ML & Data Science), Dicoding Indonesia** — reviews 100+ code submissions per month.
-- **Student Facilitator, IDCamp 2025 AI Engineer track** — mentored 47 participants; on-time graduation rose from 77% to 95% between phases.
-- **IDCamp 2024 Data Science** — one of 175 Expert-level awardees selected from 100,000+ applicants.
-- Open to **Data Scientist** and **Machine Learning Engineer** roles (remote, or hybrid in Bali).
+- 🔍 **External Reviewer (AI/ML & Data Science), Dicoding Indonesia** — reviews 100+ code submissions per month.
+- 🎓 **Student Facilitator, IDCamp 2025 AI Engineer track** — mentored 47 participants; on-time graduation rose from 77% to 95% between phases.
+- 🏆 **IDCamp 2024 Data Science** — one of 175 Expert-level awardees selected from 100,000+ applicants.
+- 💼 Open to **Data Scientist** and **Machine Learning Engineer** roles (remote, or hybrid in Bali).
 
-### How each project is built
+### How Each Project Is Built
 
 1. **Business question first**: define the decision, the user, and the cost of a wrong prediction before touching data.
 2. **Data analysis**: test the question with EDA and a simple baseline; stop if the data cannot answer it.
@@ -29,7 +29,7 @@ Data Scientist and Machine Learning Engineer focused on turning real-world data 
 
 > The goal is not the most advanced model, such as transformers, LLMs, or generative AI. The goal is a model that answers the business question and problem statement within real-world challenges and constraints: limited or imbalanced data, compute budget, and the need for results stakeholders can trust and act on.
 
-### Featured projects
+### Featured Projects
 
 | Project | Problem → Result | Stack |
 |---|---|---|
@@ -39,7 +39,7 @@ Data Scientist and Machine Learning Engineer focused on turning real-world data 
 | [**Student Dropout Early Warning**](https://github.com/DcMurphys/institute-student-dropout-prediction) | Class-weighted Random Forest catches **76% of dropouts with 84% precision** at the chosen flag threshold | scikit-learn · pandas |
 | [**Employee Attrition Early Warning**](https://github.com/DcMurphys/pharma-employee-attrition-prediction) | Calibrated, Optuna-tuned Gradient Boosting; a **top-20% review list finds 67% of leavers** | scikit-learn · Optuna |
 
-### Tech stack
+### Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-422B1C?style=flat-square&logo=python&logoColor=F9F1E8)
 ![pandas](https://img.shields.io/badge/pandas-422B1C?style=flat-square&logo=pandas&logoColor=F9F1E8)
@@ -59,7 +59,7 @@ Data Scientist and Machine Learning Engineer focused on turning real-world data 
 ![Seaborn](https://img.shields.io/badge/Seaborn-909D7B?style=flat-square)
 ![Altair](https://img.shields.io/badge/Altair-909D7B?style=flat-square)
 
-### GitHub activity
+### GitHub Statistics
 
 <p align="center">
   <img src="./profile/stats.svg" alt="GitHub stats" height="170"/>
