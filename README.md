@@ -11,14 +11,18 @@
 
 ---
 
-### About Me
-
 Data Scientist and Machine Learning Engineer focused on turning real-world data into deployed, decision-ready models: from problem framing and leakage-safe pipelines to experiment tracking, serving, and stakeholder dashboards. Every project follows CRISP-DM, ships with reproducible pipelines and automated tests, and is benchmarked against a simple baseline before a complex model is accepted.
 
-- 🔍 **External Reviewer (AI/ML & Data Science), Dicoding Indonesia** — reviews 100+ code submissions per month.
-- 🎓 **Student Facilitator, IDCamp 2025 AI Engineer track** — mentored 47 participants; on-time graduation rose from 77% to 95% between phases.
-- 🏆 **IDCamp 2024 Data Science** — one of 175 Expert-level awardees selected from 100,000+ applicants.
-- 💼 Open to **Data Scientist** and **Machine Learning Engineer** roles (remote, or hybrid in Bali).
+### About Me
+
+- 🔭 **Currently:** External Reviewer (AI/ML & Data Science) at Dicoding Indonesia, reviewing 100+ code submissions per month.
+- 🎓 **Mentoring:** guided 47 participants as Student Facilitator in the IDCamp 2025 AI Engineer track; on-time graduation rose from 77% to 95% between phases.
+- 🏆 **Recognition:** IDCamp 2024 Data Science, one of 175 Expert-level awardees selected from 100,000+ applicants.
+- 🌱 **Currently learning:** SQL and Docker.
+- 👯 **Open to collaborate on:** data science and machine learning projects built on Indonesian data, applied ML research and publications, and DS/ML education and mentoring.
+- 💬 **Ask about:** time-series forecasting, NLP, MLOps, and the CRISP-DM workflow.
+- 📫 **How to reach:** [LinkedIn](https://www.linkedin.com/in/dwicahayadharma) · [dharma.dwicahaya@gmail.com](mailto:dharma.dwicahaya@gmail.com)
+- 💼 **Open to roles:** Data Scientist and Machine Learning Engineer (remote, or hybrid in Bali).
 
 ### How Each Project Is Built
 
@@ -41,23 +45,10 @@ Data Scientist and Machine Learning Engineer focused on turning real-world data 
 
 ### Tech Stack
 
-![Python](https://img.shields.io/badge/Python-422B1C?style=flat-square&logo=python&logoColor=F9F1E8)
-![pandas](https://img.shields.io/badge/pandas-422B1C?style=flat-square&logo=pandas&logoColor=F9F1E8)
-![NumPy](https://img.shields.io/badge/NumPy-422B1C?style=flat-square&logo=numpy&logoColor=F9F1E8)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-645D1E?style=flat-square&logo=scikitlearn&logoColor=F9F1E8)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-645D1E?style=flat-square&logo=tensorflow&logoColor=F9F1E8)
-![Keras](https://img.shields.io/badge/Keras-645D1E?style=flat-square&logo=keras&logoColor=F9F1E8)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-645D1E?style=flat-square&logo=huggingface&logoColor=F9F1E8)
-![Optuna](https://img.shields.io/badge/Optuna-645D1E?style=flat-square)
-![MLflow](https://img.shields.io/badge/MLflow-B5562F?style=flat-square&logo=mlflow&logoColor=F9F1E8)
-![DagsHub](https://img.shields.io/badge/DagsHub-B5562F?style=flat-square)
-![Prometheus](https://img.shields.io/badge/Prometheus-B5562F?style=flat-square&logo=prometheus&logoColor=F9F1E8)
-![Streamlit](https://img.shields.io/badge/Streamlit-B5562F?style=flat-square&logo=streamlit&logoColor=F9F1E8)
-![pytest](https://img.shields.io/badge/pytest-4A6378?style=flat-square&logo=pytest&logoColor=F9F1E8)
-![Ruff](https://img.shields.io/badge/Ruff-4A6378?style=flat-square&logo=ruff&logoColor=F9F1E8)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-909D7B?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-909D7B?style=flat-square)
-![Altair](https://img.shields.io/badge/Altair-909D7B?style=flat-square)
+- **Languages & data:** ![Python](https://img.shields.io/badge/Python-422B1C?style=flat-square&logo=python&logoColor=F9F1E8) ![pandas](https://img.shields.io/badge/pandas-422B1C?style=flat-square&logo=pandas&logoColor=F9F1E8) ![NumPy](https://img.shields.io/badge/NumPy-422B1C?style=flat-square&logo=numpy&logoColor=F9F1E8)
+- **Machine learning:** ![scikit-learn](https://img.shields.io/badge/scikit--learn-645D1E?style=flat-square&logo=scikitlearn&logoColor=F9F1E8) ![TensorFlow](https://img.shields.io/badge/TensorFlow-645D1E?style=flat-square&logo=tensorflow&logoColor=F9F1E8) ![Keras](https://img.shields.io/badge/Keras-645D1E?style=flat-square&logo=keras&logoColor=F9F1E8) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-645D1E?style=flat-square&logo=huggingface&logoColor=F9F1E8) ![Optuna](https://img.shields.io/badge/Optuna-645D1E?style=flat-square)
+- **MLOps & deployment:** ![MLflow](https://img.shields.io/badge/MLflow-B5562F?style=flat-square&logo=mlflow&logoColor=F9F1E8) ![DagsHub](https://img.shields.io/badge/DagsHub-B5562F?style=flat-square) ![Prometheus](https://img.shields.io/badge/Prometheus-B5562F?style=flat-square&logo=prometheus&logoColor=F9F1E8) ![Streamlit](https://img.shields.io/badge/Streamlit-B5562F?style=flat-square&logo=streamlit&logoColor=F9F1E8) ![pytest](https://img.shields.io/badge/pytest-4A6378?style=flat-square&logo=pytest&logoColor=F9F1E8) ![Ruff](https://img.shields.io/badge/Ruff-4A6378?style=flat-square&logo=ruff&logoColor=F9F1E8)
+- **Visualization:** ![Matplotlib](https://img.shields.io/badge/Matplotlib-909D7B?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-909D7B?style=flat-square) ![Altair](https://img.shields.io/badge/Altair-909D7B?style=flat-square)
 
 ### GitHub Statistics
 
