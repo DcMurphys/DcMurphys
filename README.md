@@ -20,6 +20,15 @@ Data Scientist and Machine Learning Engineer focused on turning real-world data 
 - **IDCamp 2024 Data Science** — one of 175 Expert-level awardees selected from 100,000+ applicants.
 - Open to **Data Scientist** and **Machine Learning Engineer** roles (remote, or hybrid in Bali).
 
+### How each project is built
+
+1. **Business question first**: define the decision, the user, and the cost of a wrong prediction before touching data.
+2. **Data analysis**: test the question with EDA and a simple baseline; stop if the data cannot answer it.
+3. **ML model**: build only what beats the baseline, then tune and evaluate it with a metric tied to the business cost.
+4. **Delivery**: ship it as a dashboard, API, or early-warning list a team can act on.
+
+> The goal is not the most advanced model, such as transformers, LLMs, or generative AI. The goal is a model that answers the business question and problem statement within real-world challenges and constraints: limited or imbalanced data, compute budget, and the need for results stakeholders can trust and act on.
+
 ### Featured projects
 
 | Project | Problem → Result | Stack |
