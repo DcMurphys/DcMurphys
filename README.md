@@ -22,6 +22,7 @@ Data Scientist and Machine Learning Engineer focused on turning real-world data 
 - 👯 **Open to collaborate on:** data science and machine learning projects built on Indonesian data, applied ML research and publications, and DS/ML education and mentoring.
 - 💬 **Ask about:** time-series forecasting, NLP, MLOps, and the CRISP-DM workflow.
 - 📫 **How to reach:** [LinkedIn](https://www.linkedin.com/in/dwicahayadharma) · [dharma.dwicahaya@gmail.com](mailto:dharma.dwicahaya@gmail.com)
+- 😄 **Pronouns:** he/him
 - 💼 **Open to roles:** Data Scientist and Machine Learning Engineer (remote, or hybrid in Bali).
 
 ### How Each Project Is Built
